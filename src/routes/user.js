@@ -9,6 +9,7 @@ import {
 
 import { verifyToken } from "../middlewares/auth.js";
 
+
 const router = Router();
 
 router.post("/register", registerUser);
